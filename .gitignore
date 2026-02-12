@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.sqlite
+*.sqlite3
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.db_search.log
+.db_search_ad_cache.json
+.db_search_config.json
